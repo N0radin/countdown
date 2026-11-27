@@ -64,7 +64,7 @@ body{background:radial-gradient(120% 140% at 50% -20%,#17473a 0%,var(--bg) 55%,#
     <div class="clock"></div>
     <div class="msg">رمضان مبارك</div>
     <div class="bar"><b></b></div>
-    <div class="foot"><span>Sanadka 1448 · 1 Muharram</span><span class="pct"></span></div>
+    <div class="foot"><span id="hijri">1448</span><span class="pct"></span></div>
   </section>
 </main>
 <script>
@@ -84,6 +84,9 @@ body{background:radial-gradient(120% 140% at 50% -20%,#17473a 0%,var(--bg) 55%,#
     const D=Math.floor(d/864e5),H=Math.floor(d/36e5)%24,M=Math.floor(d/6e4)%60,S=Math.floor(d/1e3)%60;
     const v=[D,pad(H),pad(M),pad(S)];t.n.forEach((e,i)=>{const x=String(v[i]);if(e.textContent!==x)e.textContent=x});
     const p=Math.min(100,Math.max(0,(now-t.from)/(t.to-t.from)*100));t.el.querySelector('.bar b').style.width=p.toFixed(1)+'%';t.el.querySelector('.pct').textContent=p.toFixed(1)+'% waa dhammaaday'}};
+  const M=['Muxarram','Safar','Rabiicul Awwal','Rabiicul Aakhir','Jumaadal Uulaa','Jumaadal Aakhira','Rajab','Shacbaan','Ramadaan','Shawwaal','Dul Qacda','Dul Xijja'];
+  const hj=()=>{try{const p=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric',year:'numeric',timeZone:'Africa/Mogadishu'}).formatToParts(new Date());const g=t=>parseInt((p.find(x=>x.type===t)||{}).value,10);const d=g('day'),m=g('month'),y=g('year');if(d&&m&&y)document.getElementById('hijri').textContent=`Maanta: ${d} ${M[m-1]} ${y}`}catch(e){}};
+  hj();setInterval(hj,60000);
   tick();setInterval(tick,1000);
 }
 </script>
