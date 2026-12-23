@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Way to Jannah Countdown</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Outfit:wght@300;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: quiet, reverent, a night sky before dawn
    IDEA: two lanterns hanging side by side, each holding a time
    PICTURE: crescent moon + soft stars over a deep green night, gold numerals
    COLOUR and TYPE: night green #0c1f1a, gold #d8b25e, ivory ink; Outfit numerals, Reem Kufi Arabic
    LAYOUT: two equal cards side by side, stacked under 600px */
-:root{color-scheme:dark;--bg:#0c1f1a;--bg2:#0f2a23;--ink:#f3ead6;--mute:#a9b8ae;--gold:#d8b25e;--line:rgba(216,178,94,.28)}
+:root{color-scheme:dark;--bg:#0c1f1a;--bg2:#0f2a23;--ink:#f3ead6;--mute:#cbb8a8;--gold:#d8b25e;--line:rgba(216,178,94,.28)}
 :root[data-theme=light]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%}
-body{background:radial-gradient(120% 140% at 50% -20%,#17473a 0%,var(--bg) 55%,#07130f 100%);color:var(--ink);font:16px/1.5 "Outfit",system-ui,sans-serif;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:14px}
+body{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201200%20600%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27s%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%235c2f16%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23f3c98b%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%271200%27%20height%3D%27600%27%20fill%3D%27url%28%23s%29%27/%3E%3Ccircle%20cx%3D%27600%27%20cy%3D%27190%27%20r%3D%27120%27%20fill%3D%27%23ffc51f%27/%3E%3Cpath%20d%3D%27M0%20600V470L230%20300L370%20400L600%2080L850%20390L990%20290L1200%20450V600Z%27%20fill%3D%27%234a2611%27/%3E%3Cpath%20d%3D%27M600%2080L545%20156L580%20140L605%20170L630%20140L660%20155Z%27%20fill%3D%27%23fff%27/%3E%3Cpath%20d%3D%27M0%20600V520L200%20430L420%20560L720%20440L930%20560L1200%20480V600Z%27%20fill%3D%27%232a150a%27/%3E%3Cpath%20d%3D%27M600%2080V30%27%20stroke%3D%27%23fff%27%20stroke-width%3D%275%27/%3E%3Cpath%20d%3D%27M600%2030L655%2045L600%2060Z%27%20fill%3D%27%23fff%27/%3E%3Cg%20fill%3D%27%23fff%27%20font-family%3D%27Arial%2Csans-serif%27%20font-weight%3D%27800%27%20font-size%3D%2732%27%20text-anchor%3D%27middle%27%20letter-spacing%3D%272%27%3E%3Ctext%20x%3D%27300%27%20y%3D%27135%27%3ECONSISTENCY%3C/text%3E%3Ctext%20x%3D%27900%27%20y%3D%27200%27%3ESTEP%20BY%20STEP%3C/text%3E%3C/g%3E%3C/svg%3E") center top/cover no-repeat fixed,#5c2f16;color:var(--ink);font:16px/1.5 "Outfit",system-ui,sans-serif;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:14px}
 .sky{position:fixed;inset:0;pointer-events:none}
 .sky i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.5;animation:tw 4s ease-in-out infinite}
 @keyframes tw{50%{opacity:.08}}
 .wrap{position:relative;width:100%;max-width:980px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.card{position:relative;border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.01));overflow:hidden}
+.card{position:relative;border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;background:rgba(59,36,24,.55);overflow:hidden}
 .card::after{content:"";position:absolute;inset:auto -30% -60% -30%;height:120%;background:radial-gradient(closest-side,rgba(216,178,94,.13),transparent);pointer-events:none}
 .head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .icon{flex:none;width:44px;height:44px}
@@ -29,7 +29,7 @@ body{background:radial-gradient(120% 140% at 50% -20%,#17473a 0%,var(--bg) 55%,#
 .ar{font-family:"Reem Kufi",serif;color:var(--gold);font-size:15px;line-height:1.2}
 .sub{color:var(--mute);font-size:13px;margin-top:2px}
 .clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;position:relative;z-index:1}
-.u{text-align:center;padding:10px 2px 8px;border-radius:14px;background:rgba(0,0,0,.22);border:1px solid rgba(216,178,94,.14)}
+.u{text-align:center;padding:10px 2px 8px;border-radius:14px;background:rgba(40,22,12,.55);border:1px solid rgba(216,178,94,.14)}
 .n{font-weight:700;font-size:clamp(24px,4.4vw,40px);line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .u:first-child .n{color:var(--gold)}
 .l{font-size:12px;color:var(--mute);margin-top:6px}
@@ -41,20 +41,41 @@ body{background:radial-gradient(120% 140% at 50% -20%,#17473a 0%,var(--bg) 55%,#
 .done .msg{display:block}
 @media(max-width:600px){body{overflow:auto;align-items:flex-start}.wrap{grid-template-columns:minmax(0,1fr)}.card{padding:16px}}
 @media(prefers-reduced-motion:reduce){.sky i{animation:none}}
+body,.sub,.l,.foot{font-weight:700}
+.t,.ar,.n{font-weight:800}
+.sub,.l,.foot{color:#fff}
+.card{background:rgba(74,42,22,.78)}
+.u{background:rgba(45,23,10,.85)}
+.n,.u:first-child .n{color:#ffc51f;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+#ny{background:rgba(120,68,30,.88)}
+#ny .u{background:rgba(62,32,12,.92)}
+#ny{background:rgba(120,68,30,.95)}
+#ny .u{background:rgba(45,22,8,.72)}
+.wrap{align-items:start;margin:auto}
+body{overflow:auto;align-items:flex-start}
+.wrap{margin-bottom:0}
+body{align-items:flex-end}
+@media(max-width:600px){body{align-items:flex-start}}
+.clock{grid-template-columns:repeat(3,minmax(0,1fr))}
+#goals{position:relative;z-index:1;margin-top:12px;font-size:14px}
+#goals div{display:flex;gap:8px;align-items:center;margin-top:5px}
+#goals input[type=checkbox]{width:18px;height:18px;accent-color:#ffc51f}
+#goals input[type=text]{flex:1;background:rgba(0,0,0,.25);border:0;border-radius:8px;padding:5px 8px;color:#fff;font:inherit}
 </style>
 </head>
 <body>
 <div class="sky" id="sky" aria-hidden="true"></div>
 <main class="wrap">
-  <section class="card" id="ny" aria-label="New Me">
+  <section class="card" id="ny" aria-label="New Me Challenge">
     <div class="head">
       <svg class="icon" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="none" stroke="#d8b25e" stroke-opacity=".5"/><path d="M22 9v13l8 5" fill="none" stroke="#d8b25e" stroke-width="2.4" stroke-linecap="round"/><circle cx="22" cy="22" r="2.4" fill="#f3ead6"/></svg>
-      <div><div class="t">New Me</div><div class="sub">3 January 2028</div></div>
+      <div><div class="t">New Me Challenge</div><div class="sub">3 January 2028</div></div>
     </div>
     <div class="clock"></div>
     <div class="msg">Waqtigii waa dhammaaday</div>
     <div class="bar"><b></b></div>
     <div class="foot"><span>Bilow: 23 Dec 2026</span><span class="pct"></span></div>
+    <div id="goals"></div>
   </section>
   <section class="card" id="rm" aria-label="Ramadan">
     <div class="head">
@@ -77,17 +98,51 @@ body{background:radial-gradient(120% 140% at 50% -20%,#17473a 0%,var(--bg) 55%,#
     {id:'ny',to:Date.parse('2028-01-03T00:00:00+03:00'),from:Date.parse('2026-12-23T00:00:00+03:00')},
     {id:'rm',to:Date.parse('2027-02-08T00:00:00+03:00'),from:Date.parse('2026-06-16T00:00:00+03:00')}
   ];
-  const L=['Maalmood','Saacadood','Daqiiqo','Ilbiriqsi'];
+  const L=['Maalmood','Saacadood','Daqiiqo'];
   for(const t of T){t.el=document.getElementById(t.id);t.el.querySelector('.clock').innerHTML=L.map(l=>`<div class="u"><div class="n">0</div><div class="l">${l}</div></div>`).join('');t.n=[...t.el.querySelectorAll('.n')]}
   const pad=v=>String(v).padStart(2,'0');
   const tick=()=>{const now=Date.now();for(const t of T){let d=t.to-now;if(d<=0){t.el.classList.add('done');t.el.querySelector('.bar b').style.width='100%';t.el.querySelector('.pct').textContent='100%';continue}
+    t.el.classList.remove('done');
     const D=Math.floor(d/864e5),H=Math.floor(d/36e5)%24,M=Math.floor(d/6e4)%60,S=Math.floor(d/1e3)%60;
     const v=[D,pad(H),pad(M),pad(S)];t.n.forEach((e,i)=>{const x=String(v[i]);if(e.textContent!==x)e.textContent=x});
     const p=Math.min(100,Math.max(0,(now-t.from)/(t.to-t.from)*100));t.el.querySelector('.bar b').style.width=p.toFixed(1)+'%';t.el.querySelector('.pct').textContent=p.toFixed(1)+'% waa dhammaaday'}};
   const M=['Muxarram','Safar','Rabiicul Awwal','Rabiicul Aakhir','Jumaadal Uulaa','Jumaadal Aakhira','Rajab','Shacbaan','Ramadaan','Shawwaal','Dul Qacda','Dul Xijja'];
   const hj=()=>{try{const p=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric',year:'numeric',timeZone:'Africa/Mogadishu'}).formatToParts(new Date());const g=t=>parseInt((p.find(x=>x.type===t)||{}).value,10);const d=g('day'),m=g('month'),y=g('year');if(d&&m&&y)document.getElementById('hijri').textContent=`Maanta: ${d} ${M[m-1]} ${y}`}catch(e){}};
+  /* Ramadaan -> Ciidul Fitr -> Ciidul Adxa. OFFSET: +1 haddii bisha maalin dib loo arko, -1 haddii maalin hore */
+  const OFFSET=0;
+  const E={'9-1':['Ramadan','رمضان كريم','رمضان مبارك'],'10-1':['Ciidul Fitr','عيد الفطر','عيد فطر مبارك'],'12-10':['Ciidul Adxa','عيد الأضحى','عيد أضحى مبارك']};
+  const F=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric',year:'numeric',timeZone:'Africa/Mogadishu'});
+  const next=()=>{try{if(F.resolvedOptions().calendar!=='islamic-umalqura')return;
+    const day=864e5,z=3*36e5,mid=Math.floor((Date.now()+z)/day)*day-z;
+    const at=i=>{const p=F.formatToParts(new Date(mid+(i-OFFSET)*day+day/2));const g=n=>parseInt(p.find(x=>x.type===n).value,10);return{e:E[g('month')+'-'+g('day')],y:g('year')}};
+    let i=0;while(i<400&&!at(i).e)i++;let j=-1;while(j>-400&&!at(j).e)j--;
+    const h=at(i);if(!h.e)return;const t=T[1];t.to=mid+i*day;t.from=mid+j*day;
+    t.el.querySelector('.t').innerHTML=`${h.e[0]} ${h.y} <span class="ar">${h.e[1]}</span>`;
+    t.el.querySelector('.sub').textContent='La filayo: '+new Date(t.to).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'Africa/Mogadishu'});
+    t.el.querySelector('.msg').textContent=h.e[2]}catch(e){}};
+  next();setInterval(next,60000);
   hj();setInterval(hj,60000);
   tick();setInterval(tick,1000);
+}
+</script>
+<script>
+{
+  const K='newme',box=document.getElementById('goals');
+  let d={g:['','',''],days:{}};
+  try{d=JSON.parse(localStorage.getItem(K))||d}catch(e){}
+  const key=n=>new Date(Date.now()+3*36e5-n*864e5).toISOString().slice(0,10);
+  const save=()=>{try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+  const full=k=>(d.days[k]||[]).filter(Boolean).length===3;
+  let shown;
+  const streak=()=>{let n=full(key(0))?1:0,i=1;while(full(key(i))){n++;i++}document.getElementById('streak').textContent='Maalmo isku xiga: '+n};
+  const draw=()=>{shown=key(0);box.innerHTML='<b id="streak"></b>';
+    d.g.forEach((v,i)=>{const r=document.createElement('div'),c=document.createElement('input'),t=document.createElement('input');
+      c.type='checkbox';c.checked=!!(d.days[shown]||[])[i];c.setAttribute('aria-label','Hadaf '+(i+1)+' waa la qabtay');
+      t.type='text';t.value=v;t.placeholder='Qor hadafka '+(i+1);
+      c.onchange=()=>{(d.days[shown]=d.days[shown]||[])[i]=c.checked;save();streak()};
+      t.oninput=()=>{d.g[i]=t.value;save()};
+      r.append(c,t);box.append(r)});streak()};
+  draw();setInterval(()=>{if(key(0)!==shown)draw()},60000);
 }
 </script>
 </body>
